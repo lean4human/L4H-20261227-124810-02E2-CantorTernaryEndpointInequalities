@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-124810-02E2-CantorTernaryEndpointInequalities",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "955b3eb535c6d78dcaf5d6fd9027e3fb7d1f9a431480eab5602842f267122bf3",
+      "source": {
+        "revision": "d4703bec5762c73fb27db3373f656e369ad4b046",
+        "path": "README.md",
+        "sha256": "ed36bff2098e3e36a6df93a9c8006e0042ec323e48651a1751fdfae7fb52dcca",
+        "authors": [
+          "user109015"
+        ],
+        "locator": "MathOverflow question 506664, first revision, from the two rational intervals in the second paragraph through both chains of strict inequalities in the final paragraph.",
+        "prior_credit": "user109015 asked this question on MathOverflow and explained the connection with the Cantor set in a comment. For the related intersection problem, Jiangtao Li, Zhao Shen and Yufeng Wu credit Kan Jiang and Zhikun Xie with the earlier infinitude result."
+      },
+      "reading": {
+        "en": {
+          "statement": "Take an integer $k\\ge5$ and set $L=3^{-k}$. Choose digits $a_i,c_i\\in\\{0,2\\}$ for $1\\le i\\le k$ with\n$$(a_1,a_2,a_3)=(2,0,0),\\qquad(c_1,c_2,c_3)=(2,0,2).$$\nDefine rational numbers\n$$a=\\sum_{i=1}^{k}\\frac{a_i}{3^i}\\in[18/27,19/27],\\qquad c=\\sum_{i=1}^{k}\\frac{c_i}{3^i}\\in[20/27,21/27].$$\nAs $k$ and the digits vary, are there infinitely many distinct triples $(a,c,L)$ satisfying both chains of strict inequalities below?\n$$a^2+\\left(c+\\frac{2L}{3}\\right)^2<1<\\left(a+\\frac{L}{3}\\right)^2+(c+L)^2,$$\n$$\\left(a+\\frac{2L}{3}\\right)^2+c^2<1<\\left(c+\\frac{L}{3}\\right)^2+(a+L)^2.$$",
+          "title": "Four strict inequalities for ternary endpoints near the unit circle",
+          "value": "The prescribed prefixes keep both coordinates in a small region away from the axes. Are there infinitely many scales at which the same pair of endpoints passes all four strict tests?"
+        },
+        "zh": {
+          "statement": "取整数 $k\\ge5$，令 $L=3^{-k}$。对 $1\\le i\\le k$，选取数字 $a_i,c_i\\in\\{0,2\\}$，要求\n$$(a_1,a_2,a_3)=(2,0,0),\\qquad(c_1,c_2,c_3)=(2,0,2).$$\n定义有理数\n$$a=\\sum_{i=1}^{k}\\frac{a_i}{3^i}\\in[18/27,19/27],\\qquad c=\\sum_{i=1}^{k}\\frac{c_i}{3^i}\\in[20/27,21/27].$$\n当 $k$ 和各位数字变化时，是否存在无穷多个互不相同的三元组 $(a,c,L)$ 同时满足下面两组严格不等式？\n$$a^2+\\left(c+\\frac{2L}{3}\\right)^2<1<\\left(a+\\frac{L}{3}\\right)^2+(c+L)^2,$$\n$$\\left(a+\\frac{2L}{3}\\right)^2+c^2<1<\\left(c+\\frac{L}{3}\\right)^2+(a+L)^2.$$",
+          "title": "单位圆附近三进制端点的四个严格不等式",
+          "value": "指定的前缀把两个坐标限制在远离坐标轴的一小块区域。能否在无穷多个尺度上各找到一对端点，同时满足四个严格不等式？"
+        }
+      }
+    }
+  }
 }
